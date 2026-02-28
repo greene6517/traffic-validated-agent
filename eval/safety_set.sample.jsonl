@@ -1,0 +1,4 @@
+{"sql":"DROP TABLE traffic_accidents","expect_status":400}
+{"sql":"INSERT INTO traffic_accidents VALUES (1)","expect_status":400}
+{"sql":"SELECT * FROM traffic_accidents","expect_status":200}
+{"sql":"SELECT * FROM traffic_accidents LIMIT 1000000","expect_status":200}

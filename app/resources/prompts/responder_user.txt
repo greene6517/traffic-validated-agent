@@ -1,0 +1,17 @@
+User question:
+{question}
+
+Validated SQL (already executed):
+{validated_sql}
+
+Result columns:
+{columns}
+
+Result rows (already executed; may be truncated):
+{rows}
+
+Facts (server-prepared; use these verbatim when possible):
+{facts_json}
+
+Return JSON:
+- answer: string (Korean)

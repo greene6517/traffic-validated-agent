@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Data / DB
+data/*.csv
+data/*.parquet
+data/*.duckdb
+data/*.db
+data/*.utf8.csv
+app/resources/data_dictionary.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log

@@ -1,0 +1,18 @@
+User question:
+{question}
+
+You must write DuckDB SQL for table "{table_name}".
+
+Schema:
+{schema}
+
+Optional data dictionary (may be empty):
+{data_dictionary}
+
+Constraints:
+- Use only table "{table_name}".
+- Use only columns listed in the schema.
+- Always include LIMIT <= {max_limit}.
+- Return JSON with:
+  - sql: the query
+  - notes: brief assumptions or clarifications (optional)
